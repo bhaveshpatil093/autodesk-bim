@@ -1,0 +1,240 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 215 25% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 215 25% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 25% 15%;
+
+    /* BIM Platform Colors - Deep Blue Primary */
+    --primary: 220 85% 21%;
+    --primary-foreground: 0 0% 100%;
+    --primary-light: 220 85% 35%;
+    --primary-dark: 220 85% 15%;
+
+    /* Tech Cyan Secondary */
+    --secondary: 190 100% 50%;
+    --secondary-foreground: 220 85% 21%;
+    --secondary-light: 190 100% 65%;
+    --secondary-dark: 190 100% 35%;
+
+    /* Orange Accent for CTAs */
+    --accent: 15 100% 60%;
+    --accent-foreground: 0 0% 100%;
+    --accent-light: 15 100% 70%;
+    --accent-dark: 15 100% 50%;
+
+    /* Neutrals */
+    --muted: 210 15% 97%;
+    --muted-foreground: 215 15% 45%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 15% 88%;
+    --input: 220 15% 88%;
+    --ring: 220 85% 21%;
+
+    --radius: 0.75rem;
+
+    /* Custom gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(220 85% 21%) 0%, hsl(220 85% 35%) 100%);
+    --gradient-secondary: linear-gradient(135deg, hsl(190 100% 35%) 0%, hsl(190 100% 50%) 100%);
+    --gradient-hero: linear-gradient(135deg, hsl(220 85% 15%) 0%, hsl(220 85% 21%) 50%, hsl(190 100% 35%) 100%);
+    --gradient-mesh: radial-gradient(at 40% 20%, hsl(220 85% 25%) 0px, transparent 50%), radial-gradient(at 80% 0%, hsl(190 100% 35%) 0px, transparent 50%), radial-gradient(at 0% 50%, hsl(220 85% 15%) 0px, transparent 50%);
+
+    /* Shadows */
+    --shadow-sm: 0 1px 2px 0 hsl(220 85% 21% / 0.05);
+    --shadow-md: 0 4px 6px -1px hsl(220 85% 21% / 0.1);
+    --shadow-lg: 0 10px 15px -3px hsl(220 85% 21% / 0.1);
+    --shadow-xl: 0 20px 25px -5px hsl(220 85% 21% / 0.1);
+    --shadow-glow: 0 0 40px hsl(190 100% 50% / 0.3);
+    --shadow-accent: 0 10px 30px -10px hsl(15 100% 60% / 0.4);
+
+    /* Transitions */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-spring: all 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 220 30% 8%;
+    --foreground: 0 0% 98%;
+
+    --card: 220 25% 12%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 220 25% 12%;
+    --popover-foreground: 0 0% 98%;
+
+    --primary: 190 100% 50%;
+    --primary-foreground: 220 30% 8%;
+    --primary-light: 190 100% 65%;
+    --primary-dark: 190 100% 35%;
+
+    --secondary: 220 25% 20%;
+    --secondary-foreground: 0 0% 98%;
+    --secondary-light: 220 25% 30%;
+    --secondary-dark: 220 25% 15%;
+
+    --accent: 15 100% 60%;
+    --accent-foreground: 0 0% 100%;
+    --accent-light: 15 100% 70%;
+    --accent-dark: 15 100% 50%;
+
+    --muted: 220 25% 15%;
+    --muted-foreground: 215 15% 65%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 220 25% 20%;
+    --input: 220 25% 20%;
+    --ring: 190 100% 50%;
+
+    --gradient-primary: linear-gradient(135deg, hsl(220 30% 12%) 0%, hsl(220 85% 21%) 100%);
+    --gradient-secondary: linear-gradient(135deg, hsl(190 100% 35%) 0%, hsl(190 100% 50%) 100%);
+    --gradient-hero: linear-gradient(135deg, hsl(220 30% 8%) 0%, hsl(220 85% 21%) 50%, hsl(190 100% 35%) 100%);
+    --gradient-mesh: radial-gradient(at 40% 20%, hsl(220 85% 25%) 0px, transparent 50%), radial-gradient(at 80% 0%, hsl(190 100% 35%) 0px, transparent 50%), radial-gradient(at 0% 50%, hsl(220 30% 12%) 0px, transparent 50%);
+
+    --shadow-glow: 0 0 40px hsl(190 100% 50% / 0.5);
+    --shadow-accent: 0 10px 30px -10px hsl(15 100% 60% / 0.6);
+
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading font-bold tracking-tight;
+  }
+}
+
+@layer utilities {
+  .text-gradient-primary {
+    @apply bg-gradient-to-r from-primary to-primary-light bg-clip-text text-transparent;
+  }
+
+  .text-gradient-secondary {
+    @apply bg-gradient-to-r from-secondary to-secondary-light bg-clip-text text-transparent;
+  }
+
+  .text-gradient-accent {
+    @apply bg-gradient-to-r from-accent to-accent-light bg-clip-text text-transparent;
+  }
+
+  .bg-gradient-mesh {
+    background: var(--gradient-mesh);
+  }
+
+  .shadow-glow {
+    box-shadow: var(--shadow-glow);
+  }
+
+  .shadow-accent {
+    box-shadow: var(--shadow-accent);
+  }
+
+  .transition-smooth {
+    transition: var(--transition-smooth);
+  }
+
+  .transition-spring {
+    transition: var(--transition-spring);
+  }
+
+  .animate-float {
+    animation: float 6s ease-in-out infinite;
+  }
+
+  .animate-pulse-slow {
+    animation: pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  }
+
+  .animate-fade-in {
+    animation: fadeIn 0.8s ease-out;
+  }
+
+  .animate-slide-up {
+    animation: slideUp 0.8s ease-out;
+  }
+
+  .animate-scale-in {
+    animation: scaleIn 0.5s ease-out;
+  }
+
+  @keyframes float {
+    0%, 100% {
+      transform: translateY(0px);
+    }
+    50% {
+      transform: translateY(-20px);
+    }
+  }
+
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+
+  @keyframes slideUp {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes scaleIn {
+    from {
+      opacity: 0;
+      transform: scale(0.9);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+}
