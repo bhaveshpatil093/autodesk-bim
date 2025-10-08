@@ -76,7 +76,7 @@ export function MeetTheTeam() {
   return (
     <section className="w-full flex flex-col items-center justify-center py-20 bg-gradient-to-b from-gray-50 via-white to-gray-100">
       <div className="text-center mb-12">
-        <h2 className="text-4xl md:text-5xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-purple-500 to-pink-500">
+        <h2 className="text-4xl md:text-5xl font-extrabold text-black">
           Meet the Team 🚀
         </h2>
         <p className="mt-4 text-lg text-gray-600 max-w-2xl mx-auto">
