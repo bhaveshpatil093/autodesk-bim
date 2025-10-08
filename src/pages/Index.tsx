@@ -7,6 +7,7 @@ import TechnologyStack from "@/components/TechnologyStack";
 import ProcessFlow from "@/components/ProcessFlow";
 import CTASection from "@/components/CTASection";
 import Footer from "@/components/Footer";
+import { MeetTheTeam } from "@/components/MeetTeam";
 
 const Index = () => {
   return (
@@ -17,6 +18,7 @@ const Index = () => {
       <SolutionSection />
       <ImpactMetrics />
       <TechnologyStack />
+      <MeetTheTeam/>
       <ProcessFlow />
       <CTASection />
       <Footer />
